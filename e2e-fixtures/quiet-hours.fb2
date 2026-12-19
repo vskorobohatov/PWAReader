@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
+  <description>
+    <title-info>
+      <genre>fiction</genre>
+      <genre>short_stories</genre>
+      <author>
+        <first>Ada</first>
+        <middle-name>M</middle-name>
+        <last-name>Meridian</last-name>
+        <email>ada@example.com</email>
+      </author>
+      <author>
+        <first>Bo</first>
+        <last-name>Kristiansen</last-name>
+      </author>
+      <book-title>Quiet Hours</book-title>
+      <annotation>An anthology of small moments, told slowly.</annotation>
+      <annotation>The second annotation adds nothing but style.</annotation>
+      <date value="2020-01-01">2020</date>
+      <translator>Ivy Translator</translator>
+      <publisher>Northwind Press</publisher>
+      <isbn>978-1234567001</isbn>
+      <keywords>silence, evening, rain</keywords>
+    </title-info>
+    <document-info>
+      <author><first>Doc</first><last-name>Author</last-name></author>
+      <date value="2020-06-01">2020-06-01</date>
+      <program-used>Fixture generator</program-used>
+    </document-info>
+  </description>
+  <body>
+    <section id="cover">
+      <image l:href="#cover_img"/>
+    </section>
+    <section id="ch1">
+      <title><p>Chapter One: The Rain Room</p><subtitle>on patience</subtitle></title>
+      <p>It rained for <strong>three days</strong>, and <em>nobody</em> minded. The kettle <i>whistled</i>, the <u>floorboards</u> settled, and the cat wrote small <strike>storms</strike> on the window. She used the term <code>meow()</code> exactly once, E=mc<sup>2</sup> style, while H<sub>2</sub>O stayed warm on the <big>old</big> <small>stove</small>.</p>
+      <p>There is a note about rain<a l:href="#note1">1</a> here, and a link to <a l:href="#ch2">Chapter Two</a>, or to the <a l:href="https://example.com">outside world</a>.</p>
+      <empty-line/>
+      <poem>
+        <epigraph><p>“Rain makes rooms smaller.”</p></epigraph>
+        <stanza>
+          <verse>the kettle sings</verse>
+          <verse>a low brass <i>goodbye</i></verse>
+        </stanza>
+        <stanza>
+          <verse>and the cat counts hours</verse>
+          <verse>in <canvas row="1" column="2">soft decimal code</canvas></verse>
+        </stanza>
+        <text-author>Ada Meridian</text-author>
+      </poem>
+      <table>
+        <tr><th><p>Hour</p></th><th><p>Mood</p></th></tr>
+        <tr><td><p>Dusk</p></td><td><p>Amber</p></td></tr>
+        <tr><td><p>Night</p></td><td><p>Indigo</p></td></tr>
+      </table>
+    </section>
+    <section id="ch2">
+      <title><p>Chapter Two: The Long Corridor</p></title>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.0).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.1).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.2).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.3).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.4).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.5).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.6).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.7).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.8).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.9).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.10).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.11).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.12).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.13).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.14).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.15).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.16).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.17).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.18).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.19).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.20).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.21).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.22).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (2.23).</p>
+      <citation>
+        <p>“We read to know we are not alone.”</p>
+      </citation>
+      <section id="ch2s1">
+        <title><p>2.1 The Window</p></title>
+        <p>The window gave back the rain in miniature, a smaller argument, better settled.</p>
+      </section>
+      <image l:href="#ill1" alt="A window at dusk"/>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.0).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.1).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.2).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.3).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.4).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.5).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.6).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.7).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.8).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.9).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.10).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (3.11).</p>
+    </section>
+    <section id="ch3">
+      <title><p>Chapter Three: Morning</p></title>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.0).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.1).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.2).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.3).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.4).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.5).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.6).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.7).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.8).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (4.9).</p>
+      <subtitle>and so the hours passed</subtitle>
+    </section>
+  </body>
+  <body name="notes">
+    <section id="note1">
+      <title><p>About rain</p></title>
+      <p>The rain was, technically, drizzle. The distinction mattered to nobody in the rain room.</p>
+    </section>
+  </body>
+  <binary id="cover_img" content-type="image/png">iVBORw0KGgoAAAANSUhEUgAAAHgAAACgCAYAAADHCaiQAAABk0lEQVR4nO3RsQmAMAAAwazhJDZO4jQZzr3iBHZC4Lni+ocf93ksusbuAAzmr8HPvAgwOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOM7gOIPjDI4zOO5zMD0Gxxkc9wKJx+FUnra01QAAAABJRU5ErkJggg==</binary>
+  <binary id="ill1" content-type="image/png">iVBORw0KGgoAAAANSUhEUgAAAFAAAAA8CAYAAADxJz2MAAAAiklEQVR4nO3QwQ1AQAAAQYV560AvylCCTmkBkZxN5rH/zUzzsp563zR6oB7ALwG3/dCNAAIEmA4gQIDpAAIEmA4gQIDpAAIEmA4gQIDpAAIEmA4gQIDpAAIEmA4gQIDpAAIEmA4gQIDpAAIEmA4gQIDpAAIEmA4gQIDpAAIEmA4gwJ8C6nkAAY7tAgLILZ6f32JLAAAAAElFTkSuQmCC</binary>
+</FictionBook>

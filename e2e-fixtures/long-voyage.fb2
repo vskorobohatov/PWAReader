@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
+  <description>
+    <title-info>
+      <genre>adventure</genre>
+      <author><first>Bo</first><last-name>Kristiansen</last-name></author>
+      <book-title>The Long Voyage</book-title>
+      <annotation>A very small sea story.</annotation>
+    </title-info>
+  </description>
+  <body>
+    <section id="c1">
+      <title><p>Departure</p></title>
+      <p>The harbor lights went out one by one, and the <em>Havanna</em> slipped into the dark.</p>
+    </section>
+    <section id="c2">
+      <title><p>Open Water</p></title>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.0).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.1).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.2).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.3).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.4).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.5).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.6).</p>
+      <p>the quiet hour settled over the small town like warm dust on unfinished letters and nobody thought to move while the evening lasted and the lamplight stretched its amber sentence across the floor (5.7).</p>
+    </section>
+  </body>
+</FictionBook>

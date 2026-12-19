@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Golos Text', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  text-size-adjust: 100%;
+  overscroll-behavior: none;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Reader typography hooks — bound to book settings via inline styles */
+.reader-content {
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  overflow-wrap: break-word;
+}
+.reader-content p {
+  margin: 0 0 var(--r-ps, 0.9em);
+  text-align: justify;
+  hyphens: auto;
+}
+/* the last block must not add paragraph spacing below it —
+   vertical padding is measured from the screen edge */
+.reader-content > :last-child,
+.reader-content > :last-child > :last-child {
+  margin-bottom: 0;
+}
+.reader-content code {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 0.9em;
+  background: rgb(127 127 127 / 0.12);
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+}
+.reader-content a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 2px;
+}
+.reader-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0 0 var(--r-ps, 0.9em);
+  font-size: 0.92em;
+}
+.reader-content td,
+.reader-content th {
+  border: 1px solid rgb(127 127 127 / 0.35);
+  padding: 0.35em 0.5em;
+  text-align: left;
+  vertical-align: top;
+}

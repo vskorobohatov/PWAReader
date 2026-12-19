@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
+  <description>
+    <title-info>
+      <genre>Проза</genre>
+      <author><first>Анна</first><last-name>Северная</last-name></author>
+      <book-title>Тихие часы</book-title>
+      <annotation>Короткий рассказ о вечернем свете.</annotation>
+    </title-info>
+  </description>
+  <body>
+    <section id="gl1">
+      <title><p>Глава первая</p></title>
+      <p>Вечер опускался на город slowly, and the lamps came on «one by one» — like quiet answers to an unasked question. Ёжик шёл по мостовой.</p>
+      <p>№ 12. “Как тебе здесь?” — спросила она. И ответ № 2: «Тихо».</p>
+    </section>
+    <section id="gl2">
+      <title><p>Глава вторая</p></title>
+      <p>Ночь была тише, чем обещал день, and the river carried its indigo sentence onward.</p>
+    </section>
+  </body>
+</FictionBook>
