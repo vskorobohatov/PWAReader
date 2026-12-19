@@ -3,6 +3,8 @@ import { Link, useNavigate } from 'react-router-dom'
 import { BookOpen, Library, Plus } from 'lucide-react'
 import { db } from '../../db/schema'
 import { BookCover } from '../../components/books/BookCover'
+import { ContentWrapper } from '../../components/layout/ContentWrapper'
+import { PageHeader } from '../../components/layout/PageHeader'
 import { Button } from '../../components/ui/Button'
 import { EmptyState, ProgressBar } from '../../components/ui/EmptyState'
 import { useAddBooks } from '../../components/books/useAddBooks'
@@ -39,19 +41,15 @@ export function HomePage() {
       : 0
 
   return (
-    <div className="pt-safe">
-      <header className="flex items-center justify-between pb-6 pt-6">
-        <div>
-          <h1 className="font-display text-2xl font-bold tracking-tight text-ink">
-            BookReader
-          </h1>
-          <p className="mt-0.5 text-sm text-muted">
-            {list.length === 0
-              ? 'Your pocket library'
-              : `${list.length} book${list.length === 1 ? '' : 's'} in your library`}
-          </p>
-        </div>
-      </header>
+    <ContentWrapper>
+      <PageHeader
+        title="BookReader"
+        subtitle={
+          list.length === 0
+            ? 'Your pocket library'
+            : `${list.length} book${list.length === 1 ? '' : 's'} in your library`
+        }
+      />
 
       {addBooks.input}
 
@@ -146,6 +144,6 @@ export function HomePage() {
           </Button>
         </div>
       )}
-    </div>
+    </ContentWrapper>
   )
 }

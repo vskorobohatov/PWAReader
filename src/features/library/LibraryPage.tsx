@@ -5,6 +5,8 @@ import { ArrowDownUp, BookMarked, Plus } from 'lucide-react'
 import { db, type BookRecord } from '../../db/schema'
 import { deleteBook } from '../../db/repo'
 import { BookCard } from '../../components/books/BookCard'
+import { ContentWrapper } from '../../components/layout/ContentWrapper'
+import { PageHeader } from '../../components/layout/PageHeader'
 import { Button } from '../../components/ui/Button'
 import { IconButton } from '../../components/ui/IconButton'
 import { SearchField } from '../../components/ui/SearchField'
@@ -63,25 +65,21 @@ export function LibraryPage() {
     })
   }, [list, debouncedQuery, sortKey, asc])
   return (
-    <div className="pt-safe">
-      <header className="flex items-center justify-between gap-3 pb-4 pt-6">
-        <div>
-          <h1 className="font-display text-2xl font-bold tracking-tight text-ink">
-            Library
-          </h1>
-          <p className="mt-0.5 text-sm text-muted">
-            {list.length} book{list.length === 1 ? '' : 's'}
-          </p>
-        </div>
-        <Button
-          variant="primary"
-          icon={<Plus className="h-4.5 w-4.5" />}
-          onClick={addBooks.open}
-          disabled={addBooks.busy}
-        >
-          Add book
-        </Button>
-      </header>
+    <ContentWrapper>
+      <PageHeader
+        title="Library"
+        subtitle={`${list.length} book${list.length === 1 ? '' : 's'}`}
+        actions={
+          <Button
+            variant="primary"
+            icon={<Plus className="h-4.5 w-4.5" />}
+            onClick={addBooks.open}
+            disabled={addBooks.busy}
+          >
+            Add book
+          </Button>
+        }
+      />
 
       {addBooks.input}
 
@@ -178,6 +176,6 @@ export function LibraryPage() {
           setToRemove(null)
         }}
       />
-    </div>
+    </ContentWrapper>
   )
 }

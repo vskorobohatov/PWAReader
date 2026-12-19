@@ -15,6 +15,8 @@ import {
   readDataFile,
   type ImportSummary,
 } from '../../db/exportImport'
+import { ContentWrapper } from '../../components/layout/ContentWrapper'
+import { PageHeader } from '../../components/layout/PageHeader'
 import { Switch } from '../../components/ui/Switch'
 import { SegmentedControl } from '../../components/ui/SegmentedControl'
 import { Button } from '../../components/ui/Button'
@@ -95,12 +97,8 @@ export function SettingsPage() {
     ? pendingBooks!.books!.length
     : 0
   return (
-    <div className="pt-safe">
-      <header className="pb-6 pt-6">
-        <h1 className="font-display text-2xl font-bold tracking-tight text-ink">
-          Settings
-        </h1>
-      </header>
+    <ContentWrapper>
+      <PageHeader title="Settings" />
 
       <div className="flex flex-col gap-6">
         <Section title="Library">
@@ -202,7 +200,7 @@ export function SettingsPage() {
         onCancel={() => setPendingImport(null)}
         onConfirm={runImport}
       />
-    </div>
+    </ContentWrapper>
   )
 }
 
