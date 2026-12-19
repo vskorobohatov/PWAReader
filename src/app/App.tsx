@@ -21,9 +21,12 @@ function useAppSettingsLive() {
   })
 }
 
+// BASE_URL is '/' in dev and the project subpath (e.g. '/PWAReader') on GitHub Pages
+const basename = import.meta.env.BASE_URL.replace(/\/+$/, '') || '/'
+
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <ToastProvider>
         <SystemEffects />
         <Routes>
